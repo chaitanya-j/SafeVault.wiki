@@ -1,4 +1,5 @@
 ****** Welcome to the SafeVault wiki!******
+
 This app is an extremely secure Password Manager. This Password Manager uses AES-256 Encryption to keep all your passwords safe. This encryption algorithm is extremely safe and complex. It uses multiple layers of encryption by changing and alternating the values. It's the most recognized and trusted encryption algorithm in the world. 
 
 My app's Instructions:
